@@ -165,7 +165,7 @@ Any app that can add a remote MCP server (streamable HTTP) works. If it can't si
 - **Free:** 14 patterns, code and CSS, HD images, tiles, HD video and GIFs up to 900px.
 - **Pro:** the 9 Pro patterns, 4K and 8K images, SVG, 4K video, 1200px GIFs, the MCP and no sponsors. $8 a month, or $69 once for life.
 
-Launch prices until 31 December: **$5 a month** or **$49 for life**. [See plans →](https://pattterns.app/#pricing)
+Launch prices until 15 January: **$5 a month** or **$49 for life**. [See plans →](https://pattterns.app/#pricing)
 
 ## Questions and ideas
 
