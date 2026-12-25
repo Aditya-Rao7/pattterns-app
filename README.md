@@ -19,7 +19,7 @@
 
 ## What it is
 
-Pattterns is a pattern editor that runs in your browser. Pick one of 23 patterns, start from one of 160+ ready-made styles, and change anything: colours, size, speed, how it reacts to the cursor. Then take it with you:
+Pattterns is a pattern editor that runs in your browser. Pick one of 24 patterns, start from one of 160+ ready-made styles, and change anything: colours, size, speed, how it reacts to the cursor. Then take it with you:
 
 - **Code** for your site: an HTML snippet, a React component or pure CSS. No libraries.
 - **Images and video**: PNG, seamless tiles, MP4 and GIF.
@@ -31,7 +31,7 @@ It's free to use, with no account needed. No watermark, and fine for commercial 
 
 ## The patterns
 
-<img src="media/patterns.png" alt="All 23 Pattterns patterns, from Dot Grid and Halftone to Streams and Leather" width="760">
+<img src="media/patterns.png" alt="All 24 Pattterns patterns, from Dot Grid and Halftone to Streams and Leather" width="760">
 
 | Free | | | |
 |---|---|---|---|
@@ -40,9 +40,9 @@ It's free to use, with no account needed. No watermark, and fine for commercial 
 | Weave | Contours | Grain | Stripes |
 | Tunnel | Ripples | | |
 
-**Pro:** Streams, Curtain, Warp, Sparkle, Rain, Goo Grid, Leather, Lattice and Signals.
+**Pro:** Dunes, Streams, Curtain, Warp, Sparkle, Rain, Goo Grid, Leather, Lattice and Signals.
 
-Every pattern tiles seamlessly except Tunnel, Warp, Curtain, Streams, Sparkle and Rain, which are made to fill one frame.
+Every pattern tiles seamlessly except Tunnel, Dunes, Warp, Curtain, Streams, Sparkle and Rain, which are made to fill one frame.
 
 ## Try one
 
@@ -163,7 +163,7 @@ Any app that can add a remote MCP server (streamable HTTP) works. If it can't si
 ## Pricing
 
 - **Free:** 14 patterns, code and CSS, HD images, tiles, HD video and GIFs up to 900px.
-- **Pro:** the 9 Pro patterns, 4K and 8K images, SVG, 4K video, 1200px GIFs, the MCP and no sponsors. $8 a month, or $69 once for life.
+- **Pro:** the 10 Pro patterns, 4K and 8K images, SVG, 4K video, 1200px GIFs, the MCP and no sponsors. $8 a month, or $69 once for life.
 
 Launch prices until 15 January: **$5 a month** or **$49 for life**. [See plans →](https://pattterns.app/#pricing)
 
